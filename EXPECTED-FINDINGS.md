@@ -1,20 +1,20 @@
 # Expected findings
 
-Results of `dita-check` (dita-tools `dev` with `@dita-viewer/core` 1.2.0) on this corpus, and whether each is correct.
+Results of `dita-check` (dita-tools `dev` with `@dita-viewer/core` 1.2.0; rows marked "fixed" no longer occur with the later core) on this corpus, and whether each is correct.
 Update this file when a check changes.
 
 ## Clean roots (should have no errors)
 
 | Root | Reported | Verdict |
 | --- | --- | --- |
-| `maps/suite.ditamap` | `format-mismatch` error on `topics/misc/bundle.dita` (`<dita>` ditabase root) | **False positive** - ditabase is valid DITA |
-| | `validation` warnings "Topic `<glossentry>` has no `<title>`", "Root element `<dita>` is not a DITA topic" | **False positive** - glossentry has `glossterm`; `dita` is a valid root |
-| | `format-mismatch` error on `<ditavalref href="...ditaval">` | **False positive** - ditavalref points at a DITAVAL by design |
+| `maps/suite.ditamap` | `format-mismatch` error on `topics/misc/bundle.dita` (`<dita>` ditabase root) | **False positive** (fixed in core after 1.2.0) - ditabase is valid DITA |
+| | `validation` warnings "Topic `<glossentry>` has no `<title>`", "Root element `<dita>` is not a DITA topic" | **False positive** (fixed in core after 1.2.0) - glossentry has `glossterm`; `dita` is a valid root |
+| | `format-mismatch` error on `<ditavalref href="...ditaval">` | **False positive** (fixed in core after 1.2.0) - ditavalref points at a DITAVAL by design |
 | | `missing-navtitle` warning on `modules/mesher.ditamap` (`scope="peer"`) | Correct; navtitle is optional for a peer map, arguably too noisy |
 | `maps/suite-book.ditamap` | `unreferenced-link` warnings for three topics only linked from other topics | Correct (they are in `suite.ditamap`, not in the book) |
 | `zh-CN/suite.ditamap` | `resource-only-target`, `unreferenced-link` warnings | Correct for this partial map |
-| `learning/course.ditamap` | `format-mismatch` error on `learningObjectMapRef` -> `lessons.ditamap` | **False positive** - the learning mapref specialization is a map reference |
-| `scheme/subject-scheme.ditamap` | `format-mismatch` error on `schemeref` -> `other-scheme.ditamap` | **False positive** - schemeref is a map reference |
+| `learning/course.ditamap` | `format-mismatch` error on `learningObjectMapRef` -> `lessons.ditamap` | **False positive** (fixed in core after 1.2.0) - the learning mapref specialization is a map reference |
+| `scheme/subject-scheme.ditamap` | `format-mismatch` error on `schemeref` -> `other-scheme.ditamap` | **False positive** (fixed in core after 1.2.0) - schemeref is a map reference |
 
 ## defects/defects.ditamap
 
