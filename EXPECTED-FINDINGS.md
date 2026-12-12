@@ -31,10 +31,10 @@ Update this file when a check changes.
 | Duplicate element id in one topic | `duplicate-element-id` | yes |
 | conref to missing id / file | `invalid-id-reference` / `missing-reference` | yes |
 | xref to missing element id in an existing topic | `invalid-id-reference` | yes |
-| xref to missing **topic id** (`file.dita#no-such-topic`) | `invalid-id-reference` | **no** - only an `unreferenced-link` warning |
-| Local xref to a missing id (`#broken-links/nowhere`) | `invalid-id-reference` | **no** - not reported |
-| Orphan topic (`topics/unreferenced.dita`, only a keydef points at it) | unreferenced topic | **no** - no such check |
-| Unused key (`unused-key`) | unused key | **no** - no such check |
+| xref to missing **topic id** (`file.dita#no-such-topic`) | `invalid-ref-topic-id` | yes (core after `core-ref-checks`) |
+| Local xref to a missing id (`#broken-links/nowhere`) | `invalid-id-reference` | yes (core after `core-ref-checks`) |
+| Orphan topic (`defects/topics/orphan.dita`, nothing points at it) | `unreferenced-file` | yes, when `dita-check.json` sets `"orphans": true` (dita-check after `dita-tools-orphans`); `topics/unreferenced.dita` is reached by a keydef, so it is **not** an orphan |
+| Unused key (`unused-key`) | unused key | opt-in in core (`reportUnreferencedKeys`), not exposed by dita-check yet |
 | Same topic id in two files (`same-topic-id.dita`) | none (legal) | reported as an error `duplicate-id` - questionable |
 
 `wrong-input.dita` is for the CLI: `dita-check defects/topics/wrong-input.dita` must exit 2 ("not a DITA map").
