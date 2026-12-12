@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="boundary-conditions" xml:lang="en">
+  <title>Boundary conditions</title>
+  <shortdesc>Constraints and loads that define a problem.</shortdesc>
+  <conbody>
+    <p>Every problem needs enough constraints to stop rigid-body motion. An underconstrained model fails with
+      <xref href="../reference/error-codes.dita#error-codes/e1042">error E1042</xref>.</p>
+    <ul>
+      <li id="bc-fixed">Fixed: all DOF are zero.</li>
+      <li id="bc-symmetry">Symmetry: the normal DOF is zero.</li>
+      <li id="bc-pressure">Pressure: a load normal to a face.</li>
+    </ul>
+    <section id="sym" spectitle="Using symmetry">
+      <title>Symmetry</title>
+      <p>Model one quarter of a symmetric part to cut run time.</p>
+    </section>
+  </conbody>
+</concept>

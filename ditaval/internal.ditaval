@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE val PUBLIC "-//OASIS//DTD DITA DITAVAL//EN" "ditaval.dtd">
+<val>
+  <prop att="otherprops" val="internal" action="include"/>
+  <prop att="otherprops" val="external" action="exclude"/>
+  <prop att="audience" val="expert" action="include"/>
+  <prop att="audience" val="novice" action="exclude"/>
+  <prop att="platform" val="windows" action="flag" color="blue" style="underline"/>
+  <prop att="platform" action="include"/>
+  <prop att="rev" val="4.2" action="flag"><startflag imageref="../images/logo.png"><alt-text>new</alt-text></startflag><endflag><alt-text>end</alt-text></endflag></prop>
+  <revprop action="flag" val="4.1" changebar="solid" color="red"/>
+</val>

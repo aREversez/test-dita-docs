@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="file-formats" xml:lang="en">
+  <title>File formats</title>
+  <shortdesc>Mesh and result files.</shortdesc>
+  <refbody><section><title>Mesh file</title><p>Extension <filepath>.mesh</filepath>. Contains nodes and elements.</p></section>
+    <section><title>Result file</title><p>Extension <filepath>.res</filepath>. Contains fields.</p></section></refbody>
+</reference>

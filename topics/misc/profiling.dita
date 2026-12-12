@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="profiling" xml:lang="en" audience="expert novice" product="mesher solver" platform="windows linux" otherprops="beta" rev="4.2" props="level(advanced)" deliveryTarget="html pdf">
+  <title>Conditional text</title>
+  <shortdesc>Profiling attributes on many elements.</shortdesc>
+  <body>
+    <p audience="expert">Only for experts.</p>
+    <p audience="novice">Only for novices.</p>
+    <p platform="windows">Windows only.</p>
+    <p platform="linux">Linux only.</p>
+    <p platform="windows linux macos">Windows, Linux or macOS.</p>
+    <p product="mesher">Mesher only.</p>
+    <p otherprops="internal">INTERNAL: do not publish.</p>
+    <p otherprops="external">For external readers.</p>
+    <p deliveryTarget="pdf">PDF only.</p>
+    <p rev="4.1">Added in 4.1.</p>
+    <ul><li platform="windows">Win item</li><li platform="linux">Linux item</li><li>Common item</li></ul>
+    <p>Inline <ph audience="expert">expert phrase</ph><ph audience="novice">novice phrase</ph>.</p>
+    <p props="level(basic)">Level basic.</p>
+    <p props="level(advanced)">Level advanced.</p>
+  </body>
+</topic>

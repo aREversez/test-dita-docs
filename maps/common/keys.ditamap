@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en">
+  <title>Shared keys</title>
+  <keydef keys="product-name"><topicmeta><keywords><keyword>Mesher Suite</keyword></keywords></topicmeta></keydef>
+  <keydef keys="product-mesher"><topicmeta><linktext>Mesher</linktext><keywords><keyword>Mesher</keyword></keywords></topicmeta></keydef>
+  <keydef keys="product-solver"><topicmeta><linktext>Solver</linktext><keywords><keyword>Solver</keyword></keywords></topicmeta></keydef>
+  <keydef keys="product-post"><topicmeta><keywords><keyword>Post</keyword></keywords></topicmeta></keydef>
+  <keydef keys="support-team"><topicmeta><keywords><keyword>the Support team</keyword></keywords></topicmeta></keydef>
+  <keydef keys="reuse-lib" href="../../topics/reuse/library.dita"/>
+  <keydef keys="gl-fea" href="../../topics/glossary/fea.dita"/>
+  <keydef keys="topic-whatsnew" href="../../topics/intro/whats-new.dita"/>
+  <keydef keys="topic-licence" href="../../topics/tasks/licence.dita"/>
+  <keydef keys="topic-run-solver" href="../../topics/tasks/run-solver.dita"/>
+  <keydef keys="img-stress" href="../../images/stress-contour.png" format="png"/>
+  <keydef keys="site-home" href="https://example.com/" scope="external" format="html"><topicmeta><linktext>Company site</linktext></topicmeta></keydef>
+  <keydef keys="alias-backup other-backup-name" href="../../topics/tasks/backup.dita"/>
+  <keydef keys="ui-labels"><topicmeta><keywords><keyword>UI</keyword></keywords></topicmeta></keydef>
+</map>

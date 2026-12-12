@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="library" xml:lang="en">
+  <title>Reuse library</title>
+  <shortdesc>Content that other topics pull in by reference. Not meant to be read on its own.</shortdesc>
+  <prolog><metadata><keywords><indexterm>reuse</indexterm></keywords></metadata></prolog>
+  <body>
+    <note id="backup-note" type="important">Back up the project folder before you start. A failed run can leave a result file that cannot be read.</note>
+    <note id="licence-note" type="notice">A licence for the <ph keyref="product-solver"/> module must be available on the network.</note>
+    <p id="support-contact">Contact <ph keyref="support-team"/> if the problem persists.</p>
+    <p>Default units: <ph id="unit-system">SI (m, kg, s, N, Pa)</ph></p>
+    <ul id="supported-platforms">
+      <li id="plat-win">Windows 10 or later</li>
+      <li id="plat-linux">Linux, kernel 4.18 or later</li>
+      <li id="plat-mac">macOS 13 or later</li>
+    </ul>
+    <section id="common-prereqs">
+      <title>Before you begin</title>
+      <p>Close all other applications that use the project folder.</p>
+    </section>
+    <table id="limits-table" frame="all">
+      <title>Model size limits</title>
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2*"/><colspec colname="c2" colwidth="1*"/>
+        <thead><row><entry>Item</entry><entry>Limit</entry></row></thead>
+        <tbody>
+          <row id="limit-nodes"><entry>Nodes</entry><entry>50 million</entry></row>
+          <row id="limit-elements"><entry>Elements</entry><entry>40 million</entry></row>
+          <row id="limit-parts"><entry>Parts</entry><entry>10 000</entry></row>
+        </tbody>
+      </tgroup>
+    </table>
+    <fig id="workflow-figure">
+      <title>Meridian workflow</title>
+      <image href="../../images/workflow.svg" placement="break" width="360"><alt>Mesh, then solve, then post-process</alt></image>
+    </fig>
+    <dl id="mode-definitions">
+      <dlentry id="mode-static"><dt>Static</dt><dd>Loads do not change over time.</dd></dlentry>
+      <dlentry id="mode-modal"><dt>Modal</dt><dd>Natural frequencies and mode shapes of the structure.</dd></dlentry>
+    </dl>
+  </body>
+</topic>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en">
+  <title>Deliberate defects</title>
+  <keydef keys="dup-key"><topicmeta><keywords><keyword>first definition</keyword></keywords></topicmeta></keydef>
+  <keydef keys="dup-key"><topicmeta><keywords><keyword>second definition (ignored by processors)</keyword></keywords></topicmeta></keydef>
+  <keydef keys="unused-key" href="topics/unreferenced.dita"/>
+  <keydef keys="broken-key" href="topics/not-there.dita"/>
+  <topicref href="topics/broken-links.dita"/>
+  <topicref href="topics/duplicate-ids.dita"/>
+  <topicref href="topics/same-topic-id.dita"/>
+  <topicref href="topics/malformed.dita"/>
+  <topicref href="topics/no-doctype.dita"/>
+  <topicref href="topics/keys-user.dita"/>
+  <topicref href="topics/missing-topic.dita"/>
+  <topicref href="topics/case-mismatch-target.dita"/>
+  <topicref href="topics/wrong-input.dita" keyref="undefined-topicref-key"/>
+  <mapref href="missing.ditamap"/>
+  <mapref href="defects.ditamap"/>
+  <mapref href="circular-a.ditamap"/>
+</map>

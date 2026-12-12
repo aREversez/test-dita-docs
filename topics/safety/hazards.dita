@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="hazards" xml:lang="en">
+  <title>Safety notices</title>
+  <shortdesc>Hazard statements for the test rig.</shortdesc>
+  <body>
+    <hazardstatement type="danger">
+      <messagepanel><typeofhazard>Electric shock</typeofhazard>
+        <consequence>Contact with live parts can kill.</consequence>
+        <howtoavoid>Switch off and lock out the supply first.</howtoavoid></messagepanel>
+      <hazardsymbol href="../../images/logo.png"><alt>Warning</alt></hazardsymbol>
+    </hazardstatement>
+    <hazardstatement type="caution"><messagepanel><typeofhazard>Hot surface</typeofhazard>
+      <consequence>Burns.</consequence><howtoavoid>Let the rig cool down.</howtoavoid></messagepanel></hazardstatement>
+    <note type="notice">Standard notice.</note>
+    <note type="fastpath">Fastpath note.</note>
+    <note type="other" othertype="Custom">Custom note.</note>
+  </body>
+</topic>

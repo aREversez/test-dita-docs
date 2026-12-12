@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE val PUBLIC "-//OASIS//DTD DITA DITAVAL//EN" "ditaval.dtd">
+<val>
+  <prop att="otherprops" val="internal" action="exclude"/>
+  <prop att="audience" val="expert" action="exclude"/>
+  <prop att="platform" val="linux" action="exclude"/>
+</val>

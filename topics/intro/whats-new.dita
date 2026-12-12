@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="whats-new" xml:lang="en">
+  <title>What's new in <ph keyref="product-name"/> 4.2</title>
+  <abstract><p>This release adds modal analysis in the solver, a new mesh quality report and several fixes.</p>
+    <shortdesc>New in 4.2: modal analysis and mesh quality reports.</shortdesc></abstract>
+  <body>
+    <p>The changes are grouped by module.</p>
+    <bodydiv>
+      <section><title>Solver</title><ul><li>Modal analysis with block Lanczos.</li><li>Faster contact detection.</li></ul></section>
+      <section><title>Mesher</title><ul><li>Mesh quality report.</li></ul></section>
+    </bodydiv>
+    <example><title>Change marking</title><p>Revised text carries <ph rev="4.2">a revision flag</ph>.</p></example>
+  </body>
+  <topic id="whats-new-fixes">
+    <title>Fixed problems</title>
+    <body><simpletable><sthead><stentry>ID</stentry><stentry>Summary</stentry></sthead>
+      <strow><stentry>MER-3310</stentry><stentry>Contact solver stalled on large assemblies.</stentry></strow>
+      <strow><stentry>MER-3371</stentry><stentry>Unit labels missing in plot legend.</stentry></strow></simpletable></body>
+  </topic>
+</topic>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="consumers" xml:lang="en">
+  <title>Pages that reuse content</title>
+  <shortdesc>Examples of conref, conkeyref, conrefend and conaction.</shortdesc>
+  <body>
+    <section id="conref-section">
+      <title>Direct conref</title>
+      <note conref="library.dita#library/backup-note"/>
+      <p>The default unit system is <ph conref="library.dita#library/unit-system"/>.</p>
+      <p conref="library.dita#library/support-contact"/>
+    </section>
+    <section id="conkeyref-section">
+      <title>Conref through a key</title>
+      <note conkeyref="reuse-lib/licence-note"/>
+      <p>Supported platforms:</p>
+      <ul conkeyref="reuse-lib/supported-platforms"><li>Placeholder replaced by the referenced list.</li></ul>
+    </section>
+    <section id="range-section">
+      <title>Conref range</title>
+      <p>Two of the three platforms are desktop systems:</p>
+      <ul><li conref="library.dita#library/plat-win" conrefend="library.dita#library/plat-linux"/></ul>
+    </section>
+    <section id="table-row-section">
+      <title>Reused table and rows</title>
+      <table conref="library.dita#library/limits-table"><tgroup cols="1"><colspec colname="c1"/><tbody><row><entry>Placeholder replaced by the referenced table.</entry></row></tbody></tgroup></table>
+      <table frame="all">
+        <title>Limits for the trial edition</title>
+        <tgroup cols="2">
+          <colspec colname="c1"/><colspec colname="c2"/>
+          <tbody>
+            <row conref="library.dita#library/limit-nodes"><entry>Nodes</entry><entry>Placeholder</entry></row>
+            <row><entry>Parts</entry><entry>100</entry></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section id="block-section">
+      <title>Reused figure, section and list of definitions</title>
+      <fig conref="library.dita#library/workflow-figure"/>
+      <dl conref="library.dita#library/mode-definitions"><dlentry><dt>Placeholder</dt><dd>Replaced by the referenced list.</dd></dlentry></dl>
+    </section>
+    <section id="push-section" conref="library.dita#library/common-prereqs"/>
+    <ol id="push-list">
+      <li id="push-anchor">Existing first item.</li>
+      <li conaction="pushbefore"><ph>Inserted before the anchor by a push.</ph></li>
+      <li conref="#consumers/push-anchor" conaction="mark"/>
+    </ol>
+  </body>
+</topic>

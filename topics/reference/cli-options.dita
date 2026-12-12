@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="cli-options" xml:lang="en">
+  <title>Command-line options</title>
+  <shortdesc>Options accepted by <cmdname>solver</cmdname>.</shortdesc>
+  <refbody>
+    <refsyn><title>Syntax</title>
+      <codeblock>solver [options] <varname>input</varname></codeblock>
+      <syntaxdiagram id="sd-solver">
+        <title>solver</title>
+        <groupseq><kwd>solver</kwd>
+          <groupchoice importance="optional"><kwd>--threads</kwd><kwd>--mode</kwd></groupchoice>
+          <var>input</var></groupseq>
+        <fragref href="#cli-options/sd-frag">options</fragref>
+        <fragment id="sd-frag"><groupcomp><repsep>,</repsep><delim>--</delim><oper>=</oper><sep>:</sep><kwd>opt</kwd></groupcomp></fragment>
+      </syntaxdiagram></refsyn>
+    <properties>
+      <prophead><proptypehd>Option</proptypehd><propvaluehd>Default</propvaluehd><propdeschd>Meaning</propdeschd></prophead>
+      <property><proptype>--threads</proptype><propvalue>1</propvalue><propdesc>Number of threads.</propdesc></property>
+      <property><proptype>--mode</proptype><propvalue>static</propvalue><propdesc>Solver mode, <ph conkeyref="reuse-lib/mode-static"/>.</propdesc></property>
+    </properties>
+    <section id="params"><title>Parameters</title>
+      <parml>
+        <plentry><pt>--threads</pt><pd>Thread count.</pd></plentry>
+        <plentry><pt>--mode</pt><pd>One of <option>static</option> or <option>modal</option>.</pd></plentry>
+      </parml></section>
+    <section id="exit"><title>Exit status</title>
+      <simpletable relcolwidth="1* 3*"><sthead><stentry>Code</stentry><stentry>Meaning</stentry></sthead>
+        <strow><stentry>0</stentry><stentry>Success</stentry></strow>
+        <strow><stentry>1</stentry><stentry>Failure, see <xref href="error-codes.dita"/></stentry></strow></simpletable></section>
+  </refbody>
+  <related-links><link href="config-file.dita" format="dita"/><link href="https://example.com/cli" scope="external" format="html"><linktext>Online reference</linktext><desc>More examples.</desc></link></related-links>
+</reference>

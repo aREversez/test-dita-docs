@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="config-file" xml:lang="en">
+  <title>Configuration file</title>
+  <shortdesc>The <filepath>mesher.ini</filepath> file.</shortdesc>
+  <refbody>
+    <section><title>Example</title>
+      <codeblock outputclass="language-ini">[solver]
+threads = 4
+mode = static</codeblock>
+      <screen>$ solver --config mesher.ini model.mesh</screen></section>
+    <table frame="topbot" rowsep="1" colsep="0">
+      <title>Settings</title>
+      <tgroup cols="2"><colspec colname="a" colwidth="1*"/><colspec colname="b" colwidth="3*"/>
+        <thead><row><entry>Key</entry><entry>Meaning</entry></row></thead>
+        <tbody><row><entry><codeph>threads</codeph></entry><entry>Thread count</entry></row>
+          <row><entry><codeph>mode</codeph></entry><entry>Solver mode</entry></row></tbody></tgroup>
+    </table>
+  </refbody>
+</reference>

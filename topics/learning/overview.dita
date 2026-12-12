@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE learningOverview PUBLIC "-//OASIS//DTD DITA Learning Overview//EN" "learningOverview.dtd">
+<learningOverview id="lo-overview" xml:lang="en">
+  <title>Course overview: First analysis</title>
+  <shortdesc>Learn to run a first stress analysis.</shortdesc>
+  <learningOverviewbody>
+    <lcIntro><title>Introduction</title><p>This course takes about two hours.</p></lcIntro>
+    <lcAudience><title>Audience</title><p>New engineers.</p></lcAudience>
+    <lcDuration><title>Duration</title><lcTime value="PT2H"/></lcDuration>
+    <lcPrereqs><title>Prerequisites</title><p>Basic statics.</p></lcPrereqs>
+    <lcObjectives><title>Objectives</title>
+      <lcObjectivesStem>After this course you can:</lcObjectivesStem>
+      <lcObjectivesGroup><lcObjective>build a mesh</lcObjective><lcObjective>run the solver</lcObjective></lcObjectivesGroup></lcObjectives>
+  </learningOverviewbody>
+</learningOverview>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="language" xml:lang="en">
+  <title>Language and direction</title>
+  <shortdesc>Inline language, bidi and translate flags.</shortdesc>
+  <body>
+    <p>Chinese: <ph xml:lang="zh-CN">有限元分析</ph>. Arabic: <ph dir="rtl" xml:lang="ar">مرحبا</ph>. Hebrew: <ph dir="rtl" xml:lang="he">שלום</ph>.</p>
+    <p translate="no">Do not translate this: Mesher&#8482;.</p>
+    <p>Do translate this, but not <ph translate="no">solver.exe</ph>.</p>
+    <p>Entities: &#169; &#8212; &#955; &#x4E2D; &lt;tag&gt; &amp;.</p>
+    <p>CDATA-ish: <codeph><![CDATA[if (a < b && c > d) {}]]></codeph></p>
+  </body>
+</topic>

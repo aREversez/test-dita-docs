@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" id="suite" cascade="merge" collection-type="unordered" chunk="to-content">
+  <title>Mesher Suite documentation</title>
+  <topicmeta>
+    <shortdesc>All documentation for the test suite.</shortdesc>
+    <author>aREversez</author><source>Generated test corpus</source>
+    <publisher>Test Docs</publisher>
+    <copyright><copyryear year="2026"/><copyrholder>Test Docs</copyrholder></copyright>
+    <critdates><created date="2026-12-12"/><revised modified="2026-12-12"/></critdates>
+    <permissions view="all"/>
+    <metadata><audience type="user"/><category>docs</category><keywords><keyword>mesh</keyword></keywords>
+      <prodinfo><prodname>Mesher Suite</prodname><vrmlist><vrm version="4.2"/></vrmlist></prodinfo></metadata>
+    <resourceid id="suite-map"/>
+  </topicmeta>
+  <mapref href="common/keys.ditamap" processing-role="resource-only"/>
+  <mapref href="common/reltable.ditamap"/>
+  <mapref href="common/glossary.ditamap"/>
+  <topicgroup collection-type="family">
+    <topicmeta><navtitle>Group</navtitle></topicmeta>
+    <topicref href="../topics/intro/overview.dita" keys="topic-overview"/>
+  </topicgroup>
+  <topichead navtitle="Getting started" collection-type="sequence">
+    <topicmeta><navtitle>Getting started</navtitle><shortdesc>Install and run.</shortdesc></topicmeta>
+    <topicref href="../topics/tasks/install.dita" keys="topic-install" toc="yes" print="yes" search="yes" linking="normal">
+      <topicmeta><navtitle>Install</navtitle><linktext>Installing</linktext><shortdesc>How to install.</shortdesc></topicmeta>
+      <topicref href="../topics/tasks/licence.dita"/>
+    </topicref>
+    <topicref href="../topics/tasks/run-solver.dita" locktitle="yes"/>
+    <topicref href="../topics/tasks/backup.dita" linking="targetonly" toc="no"/>
+  </topichead>
+  <topichead navtitle="Concepts">
+    <topicref href="../topics/intro/architecture.dita" chunk="to-content"/>
+    <topicref href="../topics/concepts/meshing.dita"/>
+    <topicref href="../topics/concepts/element-types.dita" copy-to="../topics/concepts/element-types-copy.dita"/>
+    <topicref href="../topics/concepts/boundary-conditions.dita" format="dita" scope="local" type="concept"/>
+  </topichead>
+  <topicset id="reference-set" navtitle="Reference">
+    <topicmeta><navtitle>Reference</navtitle></topicmeta>
+    <topicref href="../topics/reference/cli-options.dita" collection-type="choice"/>
+    <topicref href="../topics/reference/config-file.dita"/>
+    <topicref href="../topics/reference/api-functions.dita"/>
+    <topicref href="../topics/reference/units.dita"/>
+    <topicref href="../topics/reference/error-codes.dita"/>
+    <topicref href="../topics/reference/file-formats.dita"/>
+  </topicset>
+  <topicsetref href="#suite/reference-set"/>
+  <topicref href="../topics/troubleshooting/licence-failed.dita"/>
+  <topicref href="../topics/intro/whats-new.dita" print="no"/>
+  <topicref href="../topics/reuse/consumers.dita" processing-role="resource-only"/>
+  <topicref href="../topics/safety/hazards.dita"/>
+  <topicref href="../topics/misc/bundle.dita"/>
+  <topicref href="../topics/misc/multimedia.dita"/>
+  <topicref href="../topics/misc/indexing.dita"/>
+  <topicref href="../topics/misc/profiling.dita"/>
+  <topicref href="../topics/misc/language.dita"/>
+  <topicref href="../topics/misc/%E4%B8%AD%E6%96%87%E6%96%87%E4%BB%B6%E5%90%8D.dita"/>
+  <topicref href="../topics/misc/file%20with%20space.dita"/>
+  <topicref href="../topics/misc/internal-subset.dita"/>
+  <topicref href="../topics/reuse/steps-library.dita" processing-role="resource-only"/>
+  <topicref href="../topics/reuse/library.dita" processing-role="resource-only"/>
+  <topicref href="modules/mesher.ditamap" scope="peer" format="ditamap" keyscope="m1"/>
+  <topicref href="modules/solver.ditamap" format="ditamap" keyscope="s1"/>
+  <topicref href="https://example.com/" scope="external" format="html"><topicmeta><navtitle>Company site</navtitle></topicmeta></topicref>
+  <ditavalref href="../ditaval/external.ditaval"/>
+  <topicref href="../topics/machinery/replace-filter.dita"/>
+</map>

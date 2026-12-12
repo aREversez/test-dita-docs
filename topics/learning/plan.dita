@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE learningPlan PUBLIC "-//OASIS//DTD DITA Learning Plan//EN" "learningPlan.dtd">
+<learningPlan id="lo-plan" xml:lang="en">
+  <title>Plan: First analysis</title>
+  <shortdesc>Plan for the course.</shortdesc>
+  <learningPlanbody>
+    <lcNeedsAnalysis><title>Needs</title><lcOrganizational><title>Organisation</title><lcGoals>Fewer set-up errors.</lcGoals></lcOrganizational></lcNeedsAnalysis>
+    <section><title>Strategy</title><p>Hands-on, delivered in a classroom.</p></section>
+  </learningPlanbody>
+</learningPlan>

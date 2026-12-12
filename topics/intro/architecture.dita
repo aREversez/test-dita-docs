@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="architecture" xml:lang="en">
+  <title>Architecture</title>
+  <shortdesc>How the modules exchange data.</shortdesc>
+  <conbody>
+    <p>The modules share two file formats, described in <xref href="../reference/file-formats.dita"/>.</p>
+    <fig id="data-flow">
+      <title>Data flow</title>
+      <figgroup id="fg-a"><title>Input</title><p>Geometry and loads.</p></figgroup>
+      <figgroup id="fg-b"><title>Output</title><p>Results and reports.</p></figgroup>
+    </fig>
+    <p>See <xref href="#architecture/data-flow">the data flow figure</xref> and <xref href="#architecture/fg-b" type="figgroup"/>.</p>
+    <conbodydiv>
+      <section><title>Mesh file</title>
+        <p>A <term>mesh file</term> carries nodes, elements and groups.</p>
+      </section>
+      <section><title>Result file</title>
+        <p>A <term>result file</term> carries fields per time step.</p>
+      </section>
+    </conbodydiv>
+  </conbody>
+  <concept id="mesh-module">
+    <title>The mesh module</title>
+    <conbody><p>Reads CAD and writes a mesh file. Related: <xref href="../concepts/meshing.dita#meshing/quality"/>.</p></conbody>
+    <concept id="mesh-module-formats">
+      <title>Supported CAD formats</title>
+      <conbody><ul><li>STEP</li><li>IGES</li><li>Parasolid</li></ul></conbody>
+    </concept>
+  </concept>
+  <concept id="solver-module">
+    <title>The solver module</title>
+    <conbody><p>Reads a mesh file and writes a result file.</p></conbody>
+  </concept>
+  <concept id="post-module">
+    <title>The post-processing module</title>
+    <conbody><p>Reads a result file and writes images and reports.</p></conbody>
+  </concept>
+</concept>

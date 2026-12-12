@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="overview"><title>Same topic id as intro/overview.dita (legal across files)</title><body><p>OK in DITA, but confusing.</p></body></topic>

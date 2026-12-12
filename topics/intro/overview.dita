@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="overview" xml:lang="en" outputclass="landing">
+  <title>About <ph keyref="product-name"/></title>
+  <titlealts><navtitle>Overview</navtitle><searchtitle>Meridian CAE Suite overview</searchtitle></titlealts>
+  <shortdesc>The <ph keyref="product-name"/> is a set of tools for finite element modelling, solving and
+    post-processing.</shortdesc>
+  <prolog>
+    <author>Documentation Team</author>
+    <source>Product management</source>
+    <publisher>Meridian Software</publisher>
+    <copyright><copyryear year="2026"/><copyrholder>Meridian Software</copyrholder></copyright>
+    <critdates><created date="2026-01-12"/><revised modified="2026-11-30"/></critdates>
+    <permissions view="all"/>
+    <metadata>
+      <audience type="user" job="using" experiencelevel="novice"/>
+      <category>introduction</category>
+      <keywords><keyword>FEA</keyword><indexterm>overview<indexterm>product</indexterm></indexterm></keywords>
+      <prodinfo>
+        <prodname>Meridian CAE Suite</prodname><vrmlist><vrm version="4" release="2" modification="1"/></vrmlist>
+        <platform>Windows</platform><platform>Linux</platform>
+      </prodinfo>
+      <othermeta name="review-status" content="approved"/>
+    </metadata>
+    <change-historylist>
+      <change-item>
+        <change-person>A. Reviewer</change-person><change-organization>Meridian Software</change-organization>
+        <change-revisionid>4.2.1</change-revisionid><change-request-reference><change-request-system>JIRA</change-request-system><change-request-id>DOC-1021</change-request-id></change-request-reference>
+        <change-started>2026-11-01</change-started><change-completed>2026-11-30</change-completed>
+        <change-summary>Reviewed for release 4.2.1.</change-summary>
+      </change-item>
+    </change-historylist>
+    <resourceid appname="cms" id="meridian-overview"/>
+  </prolog>
+  <conbody>
+    <p>Use <ph keyref="product-mesher"/> to prepare a model, <ph keyref="product-solver"/> to compute the response
+      and <ph keyref="product-post"/> to read the results. See <xref href="architecture.dita"/> for how the
+      modules fit together.</p>
+    <section id="audience">
+      <title>Who should read this</title>
+      <p>Analysts, <term>test engineers</term> and <b>technical writers</b> who work with <i>structural</i> and
+        <u>acoustic</u> models. Examples use <tt>SI</tt> units; temperatures are in K<sup>1</sup> and the
+        symbol for a node count is N<sub>n</sub>.</p>
+      <p>Quotations look like this: <q>a good mesh is half the solution</q>, as one <cite>Meridian training guide</cite> puts it.</p>
+      <lq reftitle="Training guide" href="https://example.com/training" scope="external" format="html">A model that does not converge is usually a model with a problem, not a solver with a problem.</lq>
+    </section>
+    <section id="modules">
+      <title>The modules</title>
+      <fig id="workflow-fig" frame="all" scale="90" expanse="column">
+        <title>The three modules</title>
+        <desc>Mesh, solve, post-process.</desc>
+        <image href="../../images/workflow.svg" placement="break" align="center" width="360" height="90">
+          <alt>Mesh, then solve, then post-process</alt>
+        </image>
+      </fig>
+      <table frame="topbot" rowsep="1" colsep="0" pgwide="1" id="module-table">
+        <title>Modules at a glance</title>
+        <desc>One row per module.</desc>
+        <tgroup cols="3" align="left">
+          <colspec colname="name" colwidth="1*"/><colspec colname="purpose" colwidth="3*"/><colspec colname="exe" colwidth="1*"/>
+          <thead><row><entry>Module</entry><entry>Purpose</entry><entry>Command</entry></row></thead>
+          <tbody>
+            <row><entry><ph keyref="product-mesher"/></entry><entry>Geometry cleanup and meshing.</entry><entry><codeph>mer-mesh</codeph></entry></row>
+            <row><entry><ph keyref="product-solver"/></entry><entry>Linear and non-linear solution, NVH and thermal.</entry><entry><codeph>mer-solve</codeph></entry></row>
+            <row><entry><ph keyref="product-post"/></entry><entry>Plots, animations and reports.</entry><entry><codeph>mer-post</codeph></entry></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section id="lists">
+      <title>Kinds of lists</title>
+      <ul><li>Unordered item with a nested list:<ul><li>Inner item</li></ul></li><li>Second item</li></ul>
+      <ol><li>First</li><li>Second<ol><li>Second, a</li></ol></li></ol>
+      <sl><sli>Simple list item one</sli><sli>Simple list item two</sli></sl>
+      <dl>
+        <dlhead><dthd>Term</dthd><ddhd>Meaning</ddhd></dlhead>
+        <dlentry><dt><term>DOF</term></dt><dd>Degree of freedom.</dd></dlentry>
+        <dlentry><dt>Node</dt><dt>Vertex</dt><dd>A point where elements meet.</dd></dlentry>
+      </dl>
+      <simpletable relcolwidth="1* 2*" keycol="1" frame="all">
+        <sthead><stentry>Format</stentry><stentry>Extension</stentry></sthead>
+        <strow><stentry>Mesh</stentry><stentry>.mmsh</stentry></strow>
+        <strow><stentry>Result</stentry><stentry>.mres</stentry></strow>
+      </simpletable>
+    </section>
+    <section id="notes">
+      <title>Notes of every type</title>
+      <note>A plain note.</note>
+      <note type="note">Same as a plain note.</note>
+      <note type="tip">Use a coarse mesh first.</note>
+      <note type="fastpath">Press <userinput>F5</userinput> to solve.</note>
+      <note type="restriction">Shell elements cannot be mixed with solids in this release.</note>
+      <note type="important">Save your work first.</note>
+      <note type="remember">The unit system is set per project.</note>
+      <note type="attention">Do not edit result files by hand.</note>
+      <note type="caution">Large models can exhaust memory.</note>
+      <note type="notice">The licence server must be reachable.</note>
+      <note type="danger">Never open the enclosure while the cluster is running.</note>
+      <note type="warning">High voltage inside the test rig.</note>
+      <note type="trouble">If the mesh fails, see the troubleshooting section.</note>
+      <note type="other" othertype="Performance">Solve times grow faster than linearly with model size.</note>
+    </section>
+    <section id="inline">
+      <title>Inline markup</title>
+      <p>Click <uicontrol>Solve</uicontrol> in <wintitle>Meridian Solver</wintitle>, or choose
+        <menucascade><uicontrol>Run</uicontrol><uicontrol>Solve</uicontrol></menucascade>.
+        The command <cmdname>mer-solve</cmdname> prints <msgph>Solution complete</msgph> and writes
+        <filepath>results/run1.mres</filepath>. Set <varname>OMP_NUM_THREADS</varname> first; the product name is a trademark:
+        Meridian<tm tmtype="reg">CAE</tm>. The state <state name="mode" value="modal"/> is shown. A word that must not be
+        translated: <ph translate="no">mer-solve</ph>. A footnote follows.<fn id="fn1">The footnote text.</fn></p>
+      <p>Elements: <xmlelement>topicref</xmlelement>, attribute <xmlatt>href</xmlatt>, namespace
+        <xmlnsname>http://www.w3.org/2000/svg</xmlnsname>, processing instruction <xmlpi>xml-model</xmlpi>.</p>
+      <p>Abbreviation on first use: <abbreviated-form keyref="gl-fea"/>.</p>
+      <p>Edited text: <ph rev="4.2.1" status="changed">new wording</ph> and <ph status="deleted">old wording</ph>.</p>
+      <p>Hyphenation and breaks: a very<ph>-</ph>long word. Line one.<?linebreak?>Line two.</p>
+      <data name="release-date" value="2026-11-30"/>
+      <data name="reviewer"><data name="first" value="A."/><data name="last" value="Reviewer"/></data>
+    </section>
+    <example id="example-run">
+      <title>A first run</title>
+      <p>Mesh, solve and view a bracket:</p>
+      <codeblock outputclass="language-bash" xml:space="preserve">mer-mesh bracket.step -o bracket.mmsh
+mer-solve bracket.mmsh --mode static
+mer-post bracket.mres --plot von-mises</codeblock>
+      <screen>Solution complete in 14.2 s
+Peak von Mises stress: 212.4 MPa</screen>
+      <lines>Line one of a poem
+  Line two, indented
+Line three</lines>
+      <pre>   fixed
+   width   text</pre>
+    </example>
+    <section id="remarks">
+      <title>Editorial elements</title>
+      <draft-comment author="A. Writer" time="2026-12-01" disposition="issue">Check the figure numbers before release.</draft-comment>
+      <required-cleanup remap="legacy">Convert the legacy table.</required-cleanup>
+    </section>
+  </conbody>
+  <related-links>
+    <link href="architecture.dita" type="concept" role="next"><linktext>Architecture</linktext><desc>How the modules fit together.</desc></link>
+    <link href="https://www.oasis-open.org/committees/dita/" scope="external" format="html" type="external"><linktext>OASIS DITA TC</linktext></link>
+    <linklist>
+      <title>Related topics</title>
+      <link keyref="topic-whatsnew"/>
+      <linkinfo>These topics are good next steps.</linkinfo>
+    </linklist>
+    <linkpool type="reference" mapkeyref="x"><link href="../reference/cli-options.dita"/></linkpool>
+  </related-links>
+</concept>

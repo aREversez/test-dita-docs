@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="broken-links">
+  <title>Broken links</title>
+  <body>
+    <p>Missing file: <xref href="no-such-file.dita"/>.</p>
+    <p>Missing fragment: <xref href="../../topics/intro/overview.dita#overview/no-such-id"/>.</p>
+    <p>Missing topic id: <xref href="../../topics/intro/overview.dita#no-such-topic"/>.</p>
+    <p>Undefined key: <xref keyref="undefined-key"/>.</p>
+    <p>Undefined content key: <ph keyref="undefined-ph-key"/>.</p>
+    <p>Missing image: <image href="../../images/missing.png"><alt>missing</alt></image></p>
+    <p>Missing local anchor: <xref href="#broken-links/nowhere"/>.</p>
+    <p conref="../../topics/reuse/library.dita#library/no-such-element"/>
+    <p conref="missing-library.dita#x/y"/>
+    <p conkeyref="undefined-lib/something"/>
+  </body>
+  <related-links><link href="missing-link-target.dita"/></related-links>
+</topic>

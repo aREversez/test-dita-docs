@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="api-functions" xml:lang="en">
+  <title>API functions</title>
+  <shortdesc>The scripting API.</shortdesc>
+  <refbody>
+    <section><title>mesh_open</title>
+      <p><apiname>mesh_open</apiname> opens a mesh and returns a <apiname>Mesh</apiname> object.</p>
+      <codeblock outputclass="language-python">m = mesh_open("model.mesh")
+print(m.node_count)</codeblock>
+      <p>Signature: <ph><codeph>mesh_open(path: str) -&gt; Mesh</codeph></ph></p>
+      <p><parmname>path</parmname> is the file name. On error the call raises <apiname>MeshError</apiname>.</p>
+      <p>Programming domain: <codeph>def name</codeph>, <option>--verbose</option>,
+         <parmname>flag</parmname>, <cmdname>solver</cmdname>, <msgph>file not found</msgph>, <msgnum>E1001</msgnum>,
+         <systemoutput>Done</systemoutput>, <userinput>run</userinput>, <filepath>a/b.txt</filepath>.</p>
+      <msgblock>E1001: File not found</msgblock>
+    </section>
+  </refbody>
+</reference>

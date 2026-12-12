@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE learningAssessment PUBLIC "-//OASIS//DTD DITA Learning Assessment//EN" "learningAssessment.dtd">
+<learningAssessment id="lo-assess" xml:lang="en">
+  <title>Assessment: First analysis</title>
+  <shortdesc>Check your knowledge.</shortdesc>
+  <learningAssessmentbody>
+    <lcInteraction><lcMultipleSelect id="q3"><lcQuestion>Pick the constraints.</lcQuestion>
+      <lcAnswerOptionGroup>
+        <lcAnswerOption><lcAnswerContent>Fixed</lcAnswerContent><lcCorrectResponse/></lcAnswerOption>
+        <lcAnswerOption><lcAnswerContent>Pressure</lcAnswerContent></lcAnswerOption>
+        <lcAnswerOption><lcAnswerContent>Symmetry</lcAnswerContent><lcCorrectResponse/></lcAnswerOption>
+      </lcAnswerOptionGroup></lcMultipleSelect></lcInteraction>
+    <lcInteraction><lcSequencing id="q4"><lcQuestion>Order the steps.</lcQuestion>
+      <lcSequenceOptionGroup>
+        <lcSequenceOption><lcAnswerContent>Mesh</lcAnswerContent><lcSequence value="1"/></lcSequenceOption>
+        <lcSequenceOption><lcAnswerContent>Solve</lcAnswerContent><lcSequence value="2"/></lcSequenceOption>
+      </lcSequenceOptionGroup></lcSequencing></lcInteraction>
+    <lcInteraction><lcOpenQuestion id="q5"><lcQuestion>Explain mesh refinement.</lcQuestion>
+      <lcOpenAnswer>It makes elements smaller.</lcOpenAnswer></lcOpenQuestion></lcInteraction>
+  </learningAssessmentbody>
+</learningAssessment>

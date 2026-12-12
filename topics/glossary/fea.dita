@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossentry PUBLIC "-//OASIS//DTD DITA Glossary//EN" "glossary.dtd">
+<glossentry id="fea" xml:lang="en">
+  <glossterm>finite element analysis</glossterm>
+  <glossdef>A numerical method that divides a part into small elements.</glossdef>
+  <glossBody>
+    <glossPartOfSpeech value="noun"/>
+    <glossStatus value="preferred"/>
+    <glossProperty>Used in all modules.</glossProperty>
+    <glossUsage>Use the long form on first mention.</glossUsage>
+    <glossScopeNote>Not the same as FEM in other fields.</glossScopeNote>
+    <glossSymbol href="../../images/logo.png"><alt>logo</alt></glossSymbol>
+    <glossAlt><glossAcronym>FEA</glossAcronym></glossAlt>
+    <glossAlt><glossSynonym>finite element method</glossSynonym></glossAlt>
+    <glossAlt><glossShortForm>FE analysis</glossShortForm></glossAlt>
+    <glossAlt><glossAbbreviation>FEA</glossAbbreviation></glossAlt>
+  </glossBody>
+</glossentry>

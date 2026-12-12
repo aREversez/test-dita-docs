@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="spaced"><title>File with a space</title><body><p>Referenced as <codeph>file%20with%20space.dita</codeph>.</p></body></topic>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="install" xml:lang="zh-CN">
+  <title>安装 <ph keyref="product-name"/></title>
+  <shortdesc>在工作站上安装本软件。</shortdesc>
+  <taskbody>
+    <steps><step><cmd>运行 <filepath>setup.exe</filepath>。</cmd></step>
+      <step><cmd>选择安装文件夹。</cmd></step></steps>
+    <result><p>软件安装完成。</p></result>
+  </taskbody>
+</task>

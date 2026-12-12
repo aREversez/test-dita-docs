@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" keyscope="solver">
+  <title>Solver module</title>
+  <keydef keys="run-cmd" href="../../topics/reference/cli-options.dita"/>
+  <keydef keys="module-name"><topicmeta><keywords><keyword>Solver</keyword></keywords></topicmeta></keydef>
+  <topicref href="../../topics/tasks/run-solver.dita"/>
+  <topicref href="../../topics/reference/cli-options.dita"/>
+  <topicref href="../../topics/concepts/boundary-conditions.dita"/>
+</map>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="run-solver" xml:lang="en">
+  <title>Running the solver</title>
+  <shortdesc>Solve a prepared model from the command line.</shortdesc>
+  <taskbody>
+    <context><p conref="../reuse/library.dita#library/support-contact"/></context>
+    <steps>
+      <stepsection>Prepare the run</stepsection>
+      <step><cmd>Select a solver mode.</cmd>
+        <choices><choice>Static</choice><choice>Modal</choice></choices></step>
+      <step conref="../reuse/steps-library.dita#steps-library/step-open-project"><cmd>Open the project.</cmd></step>
+      <stepsection>Start the run</stepsection>
+      <step><cmd>Run <cmdname>solver</cmdname> with <parmname>--input</parmname> <varname>model.mesh</varname>.</cmd>
+        <info><note type="tip">Use <codeph>--threads</codeph> on multi-core machines.</note></info></step>
+      <step conkeyref="reuse-lib/step-save-project"><cmd>Save.</cmd></step>
+    </steps>
+    <result><p>A result file is written next to the mesh file.</p></result>
+  </taskbody>
+</task>

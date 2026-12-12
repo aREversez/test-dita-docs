@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Classification Map//EN" "classifyMap.dtd">
+<map id="taxonomy" xml:lang="en">
+  <title>Taxonomy</title>
+  <mapref href="../scheme/subject-scheme.ditamap" format="ditamap"/>
+  <mapref href="../maps/common/keys.ditamap" processing-role="resource-only"/>
+  <topicSubjectTable>
+    <topicSubjectHeader><topicCell><topicref href="../topics/tasks/install.dita"/></topicCell><subjectCell><subjectref keyref="windows"/></subjectCell></topicSubjectHeader>
+    <topicSubjectRow>
+      <topicCell><topicref href="../topics/tasks/run-solver.dita"/></topicCell>
+      <subjectCell><subjectref keyref="linux"/><subjectref keyref="windows"/></subjectCell>
+    </topicSubjectRow>
+  </topicSubjectTable>
+</map>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN" "generalTask.dtd">
+<task id="licence" xml:lang="en">
+  <title>Setting up the licence</title>
+  <shortdesc>Point the suite at a licence server.</shortdesc>
+  <taskbody>
+    <context><p>Licences are served over the network.</p></context>
+    <section><title>Troubleshooting</title><p>See <xref href="../troubleshooting/licence-failed.dita"/>.</p></section>
+    <steps-informal><p>Open the <uicontrol>Licence</uicontrol> dialog, enter the server name and port, and click <uicontrol>Check</uicontrol>.</p></steps-informal>
+  </taskbody>
+</task>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookmap PUBLIC "-//OASIS//DTD DITA Learning BookMap//EN" "learningBookmap.dtd">
+<bookmap id="course-book" xml:lang="en">
+  <title>First analysis course book</title>
+  <bookmeta/>
+  <chapter href="../topics/learning/overview.dita"/>
+  <chapter href="../topics/learning/content.dita"/>
+  <chapter href="../topics/learning/assessment.dita"/>
+  <appendix href="../topics/learning/summary.dita"/>
+  <backmatter><mapref href="../maps/common/keys.ditamap" processing-role="resource-only"/></backmatter>
+</bookmap>

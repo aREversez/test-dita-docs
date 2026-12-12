@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="multimedia" xml:lang="en">
+  <title>Multimedia</title>
+  <shortdesc>Objects, images and image maps.</shortdesc>
+  <body>
+    <object data="../../images/workflow.svg" type="image/svg+xml" width="360" height="90" id="obj1">
+      <desc>Workflow drawing</desc>
+      <param name="autoplay" value="false"/>
+      <param name="controls" value="true" valuetype="data"/>
+    </object>
+    <object data="https://example.com/intro.mp4" type="video/mp4" outputclass="video"><desc>Intro video</desc><param name="poster" value="../../images/logo.png"/></object>
+    <image href="../../images/workflow.svg" format="svg"><alt>Workflow</alt><longdescref href="#multimedia"/></image>
+    <image href="https://example.com/remote.png" scope="external" format="png"><alt>Remote image</alt></image>
+    <image href="../../images/stress-contour.png" keyref="img-stress"><alt>Stress contour</alt></image>
+    <imagemap>
+      <image href="../../images/ui-main-window.png"><alt>Main window</alt></image>
+      <area><shape>rect</shape><coords>0,0,100,40</coords><xref href="../tasks/install.dita"/></area>
+      <area><shape>circle</shape><coords>200,100,30</coords><xref href="../reference/cli-options.dita"/></area>
+    </imagemap>
+    <fig frame="all" scale="80" expanse="column">
+      <title>Figure with attributes</title>
+      <desc>Described.</desc>
+      <image href="../../images/mesh-example.png"><alt>Mesh</alt></image>
+    </fig>
+    <lq reftitle="Source" href="https://example.com/quote">Quoted text.</lq>
+    <lq>Block quote without a source.</lq>
+  </body>
+</topic>

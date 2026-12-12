@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossgroup PUBLIC "-//OASIS//DTD DITA Glossary Group//EN" "glossgroup.dtd">
+<glossgroup id="glossary-group" xml:lang="en">
+  <title>Terms</title>
+  <glossentry id="dof"><glossterm>degree of freedom</glossterm><glossdef>An independent displacement or rotation.</glossdef></glossentry>
+  <glossentry id="node"><glossterm>node</glossterm><glossdef>A point where elements connect.</glossdef></glossentry>
+</glossgroup>

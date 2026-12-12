@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Machinery Task//EN" "machineryTask.dtd">
+<task id="replace-filter" xml:lang="en">
+  <title>Replacing the cooling filter</title>
+  <shortdesc>Replace the filter on the test rig.</shortdesc>
+  <prolog><metadata><prodinfo><prodname>Test rig</prodname><vrmlist><vrm version="2"/></vrmlist></prodinfo></metadata></prolog>
+  <taskbody>
+    <prelreqs>
+      <reqconds><reqcond>Rig is cold.</reqcond></reqconds>
+      <reqpers><personnel>1 technician</personnel><perscat>Mechanic</perscat></reqpers>
+      <supequip><supeqli><supequi>Torque wrench</supequi></supeqli></supequip>
+      <supplies><supplyli><supply>Filter element</supply></supplyli></supplies>
+      <spares><sparesli><spare>Gasket</spare></sparesli></spares>
+      <safety><safecond>Switch off the rig.</safecond></safety>
+    </prelreqs>
+    <context><p>Replace the filter every 500 hours.</p></context>
+    <steps><step><cmd>Remove the cover.</cmd></step><step><cmd>Swap the filter.</cmd></step></steps>
+    <closereqs><reqconds><reqcond>Cover is closed.</reqcond></reqconds></closereqs>
+  </taskbody>
+</task>

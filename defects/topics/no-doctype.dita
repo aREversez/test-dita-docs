@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<topic id="no-doctype"><title>No DOCTYPE and no @class</title><body><p>Without a DTD, specialization attributes are missing. Core cannot recognise the elements.</p></body></topic>

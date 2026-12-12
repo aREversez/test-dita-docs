@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="steps-library" xml:lang="en">
+  <title>Step library</title>
+  <shortdesc>Steps that other tasks reuse.</shortdesc>
+  <taskbody>
+    <steps>
+      <step id="step-open-project"><cmd>Open the project.</cmd><info>Choose <menucascade><uicontrol>File</uicontrol><uicontrol>Open Project</uicontrol></menucascade>.</info></step>
+      <step id="step-save-project"><cmd>Save the project with <userinput>Ctrl+S</userinput>.</cmd></step>
+      <step id="step-check-licence"><cmd>Check that a licence is available.</cmd><stepresult><p>The status bar shows <systemoutput>Licence: OK</systemoutput>.</p></stepresult></step>
+    </steps>
+  </taskbody>
+</task>

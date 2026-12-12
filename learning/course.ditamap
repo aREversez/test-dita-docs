@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Learning Map//EN" "learningMap.dtd">
+<map id="course" xml:lang="en">
+  <title>First analysis course</title>
+  <mapref href="../maps/common/keys.ditamap" processing-role="resource-only"/>
+  <learningGroup>
+    <learningObjectMapRef href="lessons.ditamap"/>
+    <learningObject>
+      <learningPlanRef href="../topics/learning/plan.dita"/>
+      <learningOverviewRef href="../topics/learning/overview.dita"/>
+      <learningContentRef href="../topics/learning/content.dita"/>
+      <learningPostAssessmentRef href="../topics/learning/assessment.dita"/>
+      <learningSummaryRef href="../topics/learning/summary.dita"/>
+    </learningObject>
+  </learningGroup>
+  <mapref href="../maps/common/keys.ditamap" processing-role="resource-only"/>
+  <learningGroup><topicmeta><navtitle>Wrap-up</navtitle></topicmeta>
+    <learningObject><learningContentRef href="../topics/learning/content.dita"/><learningSummaryRef href="../topics/learning/summary.dita"/></learningObject></learningGroup>
+</map>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="install" xml:lang="en">
+  <title>Installing <ph keyref="product-name"/></title>
+  <shortdesc>Install the suite on a workstation.</shortdesc>
+  <prolog><metadata><audience type="administrator" job="installing"/><prodinfo><prodname>Mesher</prodname><vrmlist><vrm version="4.2"/></vrmlist><platform>Windows</platform><platform>Linux</platform></prodinfo></metadata></prolog>
+  <taskbody>
+    <prereq id="install-prereq"><p>Check that you have:</p>
+      <ul><li>administrator rights</li><li>8 GB of free disk space</li><li conref="../reuse/library.dita#library/plat-win"/></ul></prereq>
+    <context><p>The installer is a single package for each platform.</p></context>
+    <steps>
+      <step><cmd>Download the installer from the <xref href="https://example.com/downloads" scope="external" format="html">download page</xref>.</cmd>
+        <info><p>The download is about 1.2 GB.</p></info></step>
+      <step platform="Windows"><cmd>Run <filepath>setup.exe</filepath>.</cmd>
+        <substeps>
+          <substep><cmd>Accept the licence.</cmd></substep>
+          <substep><cmd>Choose a folder, for example <filepath>C:\Program Files\Mesher</filepath>.</cmd></substep>
+        </substeps>
+        <stepresult><p>The installer copies the files.</p></stepresult></step>
+      <step platform="Linux"><cmd>Run <userinput>sudo sh mesher-4.2.run</userinput>.</cmd>
+        <stepxmp><codeblock>$ sudo sh mesher-4.2.run
+Installing to /opt/mesher ... done</codeblock></stepxmp>
+        <tutorialinfo><p>Use <codeph>--prefix</codeph> to install elsewhere.</p></tutorialinfo></step>
+      <step importance="optional"><cmd>Add the <filepath>bin</filepath> folder to the <codeph>PATH</codeph>.</cmd>
+        <choicetable><chhead><choptionhd>Shell</choptionhd><chdeschd>Command</chdeschd></chhead>
+          <chrow><choption>bash</choption><chdesc><codeph>export PATH=$PATH:/opt/mesher/bin</codeph></chdesc></chrow>
+          <chrow><choption>PowerShell</choption><chdesc><codeph>$env:Path += ";C:\Mesher\bin"</codeph></chdesc></chrow></choicetable></step>
+      <step><cmd>Start the program from the <uicontrol>Start</uicontrol> menu.</cmd>
+        <stepresult>The <wintitle>Mesher</wintitle> window opens.</stepresult></step>
+    </steps>
+    <result><p>The suite is installed.</p>
+      <image href="../../images/ui-main-window.png"><alt>Main window</alt></image></result>
+    <example><title>Silent install</title><codeblock outputclass="language-bash">setup.exe /S /D=C:\Mesher</codeblock></example>
+    <postreq><p>Set up the licence as described in <xref keyref="topic-licence"/>.</p></postreq>
+  </taskbody>
+  <related-links><link keyref="topic-run-solver"/></related-links>
+</task>

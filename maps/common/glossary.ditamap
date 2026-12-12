@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en">
+  <title>Glossary</title>
+  <topicref href="../../topics/glossary/fea.dita" type="glossentry" processing-role="resource-only"/>
+  <topicref href="../../topics/glossary/mesh.dita" type="glossentry" processing-role="resource-only"/>
+  <topicref href="../../topics/glossary/glossary.dita" type="glossgroup"/>
+</map>

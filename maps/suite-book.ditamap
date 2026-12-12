@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookmap PUBLIC "-//OASIS//DTD DITA BookMap//EN" "bookmap.dtd">
+<bookmap id="suite-book" xml:lang="en">
+  <booktitle><booklibrary>Test Docs Library</booklibrary><mainbooktitle>Mesher Suite User Guide</mainbooktitle>
+    <booktitlealt>User Guide</booktitlealt></booktitle>
+  <bookmeta>
+    <authorinformation><personinfo><namedetails><personname><firstname>Eliot</firstname><lastname>Test</lastname></personname></namedetails></personinfo></authorinformation>
+    <publisherinformation><organization>Test Docs</organization><published><publishtype value="beta"/><completed><year>2026</year></completed></published></publisherinformation>
+    <prodinfo><prodname>Mesher Suite</prodname><vrmlist><vrm version="4.2"/></vrmlist></prodinfo>
+    <bookid><bookpartno>TD-0042</bookpartno><edition>1</edition><isbn>0-000-00000-0</isbn><booknumber>42</booknumber><volume>1</volume></bookid>
+    <bookchangehistory><approved><revisionid>1</revisionid></approved></bookchangehistory>
+    <bookrights><copyrfirst><year>2026</year></copyrfirst><bookowner><organization>Test Docs</organization></bookowner></bookrights>
+  </bookmeta>
+  <frontmatter>
+    <booklists><toc/><figurelist/><tablelist/><abbrevlist/><trademarklist/><bibliolist/><glossarylist/><indexlist/></booklists>
+    <preface href="../topics/intro/overview.dita"/>
+    <notices href="../topics/safety/hazards.dita"/>
+  </frontmatter>
+  <chapter href="../topics/reference/cli-options.dita"/>
+  <chapter navtitle="Appendices in a chapter"><topicmeta><navtitle>Troubleshooting</navtitle></topicmeta>
+    <topicref href="../topics/troubleshooting/licence-failed.dita"/></chapter>
+  <part href="../topics/intro/architecture.dita">
+    <chapter href="../topics/tasks/install.dita">
+      <topicref href="../topics/tasks/licence.dita"/>
+    </chapter>
+    <chapter href="../topics/tasks/run-solver.dita"/>
+    <chapter href="../topics/concepts/meshing.dita"/>
+  </part>
+  <appendices>
+    <appendix href="../topics/reference/error-codes.dita"/>
+    <appendix href="../topics/reference/units.dita"/>
+  </appendices>
+  <backmatter>
+    <topicref href="../topics/glossary/glossary.dita" type="glossgroup"/>
+    <amendments href="../topics/intro/whats-new.dita"/>
+    <colophon href="../topics/misc/language.dita"/>
+    <dedication href="../topics/misc/indexing.dita"/>
+    <mapref href="common/keys.ditamap" processing-role="resource-only"/>
+  </backmatter>
+</bookmap>

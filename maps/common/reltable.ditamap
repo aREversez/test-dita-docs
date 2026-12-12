@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en">
+  <title>Relationship tables</title>
+  <reltable>
+    <relheader><relcolspec type="concept"/><relcolspec type="task"/><relcolspec type="reference"/></relheader>
+    <relrow>
+      <relcell><topicref href="../../topics/concepts/meshing.dita"/></relcell>
+      <relcell><topicref href="../../topics/tasks/run-solver.dita"/></relcell>
+      <relcell><topicref href="../../topics/reference/cli-options.dita"/></relcell>
+    </relrow>
+    <relrow>
+      <relcell><topicref href="../../topics/concepts/boundary-conditions.dita"/></relcell>
+      <relcell><topicref keyref="topic-licence"/></relcell>
+      <relcell><topicref href="../../topics/reference/error-codes.dita"/><topicref href="../../topics/reference/units.dita"/></relcell>
+    </relrow>
+  </reltable>
+</map>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="error-codes" xml:lang="en">
+  <title>Error codes</title>
+  <shortdesc>Messages the solver can write.</shortdesc>
+  <refbody>
+    <properties><property id="e1042"><proptype>E1042</proptype><propvalue>Rigid body motion</propvalue><propdesc>Add constraints, see <xref href="../concepts/boundary-conditions.dita"/>.</propdesc></property>
+      <property id="e2001"><proptype>E2001</proptype><propvalue>Licence not found</propvalue><propdesc>See <xref href="../troubleshooting/licence-failed.dita"/>.</propdesc></property></properties>
+  </refbody>
+</reference>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE learningContent PUBLIC "-//OASIS//DTD DITA Learning Content//EN" "learningContent.dtd">
+<learningContent id="lo-content" xml:lang="en">
+  <title>Lesson: Meshing basics</title>
+  <shortdesc>Meshing in practice.</shortdesc>
+  <learningContentbody>
+    <lcIntro><p>Meshing divides a part into elements.</p></lcIntro>
+    <lcInstruction><p>Refine the mesh where stress changes quickly. See <xref href="../concepts/meshing.dita"/>.</p></lcInstruction>
+    <section><title>Summary</title><p>Meshes matter.</p></section>
+  </learningContentbody>
+</learningContent>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE subjectScheme PUBLIC "-//OASIS//DTD DITA Subject Scheme Map//EN" "subjectScheme.dtd">
+<subjectScheme xml:lang="en">
+  <title>Subject scheme</title>
+  <subjectdef keys="platforms">
+    <topicmeta><navtitle>Platforms</navtitle></topicmeta>
+    <subjectdef keys="windows"><topicmeta><navtitle>Windows</navtitle></topicmeta></subjectdef>
+    <subjectdef keys="linux"><topicmeta><navtitle>Linux</navtitle></topicmeta></subjectdef>
+    <subjectdef keys="macos"/>
+  </subjectdef>
+  <subjectdef keys="audiences">
+    <subjectdef keys="expert"/><subjectdef keys="novice"/>
+  </subjectdef>
+  <hasInstance><subjectdef keys="hw"/></hasInstance>
+  <hasKind><subjectdef keys="kind-a"/></hasKind>
+  <hasNarrower><subjectdef keys="narrow-a"/></hasNarrower>
+  <hasPart><subjectdef keys="part-a"/></hasPart>
+  <hasRelated><subjectdef keys="related-a"/></hasRelated>
+  <subjectHead><subjectHeadMeta><navtitle>Head</navtitle></subjectHeadMeta>
+    <subjectdef keys="headed"/></subjectHead>
+  <enumerationdef><attributedef name="platform"/><subjectdef keyref="windows"/></enumerationdef>
+  <enumerationdef><attributedef name="audience"/><subjectdef keyref="expert"/><defaultSubject keyref="expert"/></enumerationdef>
+  <schemeref href="other-scheme.ditamap"/>
+</subjectScheme>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="element-types" xml:lang="en">
+  <title>Element types</title>
+  <shortdesc>Which element to use for which job.</shortdesc>
+  <conbody>
+    <p>The stiffness of a bar element is <equation-inline>k = EA/L</equation-inline>.</p>
+    <equation-block id="eq-hooke">&#963; = E &#183; &#949;</equation-block>
+    <equation-figure id="eq-fig-bending">
+      <title>Beam bending</title>
+      <equation-block>M/I = &#963;/y = E/R <equation-number>(1)</equation-number></equation-block>
+    </equation-figure>
+    <p>A MathML equation:</p>
+    <mathml><mathmlref href="../../images/force.mml"/></mathml>
+    <p>An inline drawing:</p>
+    <svg-container><svgref href="../../images/workflow.svg"/></svg-container>
+    <table frame="all" id="element-table">
+      <title>Common elements</title>
+      <tgroup cols="3">
+        <colspec colname="c1" colwidth="1*"/><colspec colname="c2" colwidth="1*"/><colspec colname="c3" colwidth="2*"/>
+        <thead><row><entry>Name</entry><entry namest="c2" nameend="c3" align="center">Details</entry></row></thead>
+        <tbody>
+          <row><entry morerows="1" valign="middle">Beam</entry><entry>Nodes</entry><entry>2 or 3</entry></row>
+          <row><entry>DOF per node</entry><entry>6</entry></row>
+          <row><entry>Shell</entry><entry namest="c2" nameend="c3">3 or 4 nodes, 6 DOF per node</entry></row>
+          <row><entry>Solid</entry><entry>4 to 20 nodes</entry><entry>3 DOF per node</entry></row>
+        </tbody>
+      </tgroup>
+    </table>
+  </conbody>
+</concept>

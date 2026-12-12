@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="zh-CN">
+  <title>网格套件文档</title>
+  <mapref href="../maps/common/keys.ditamap" processing-role="resource-only"/>
+  <topicref href="topics/install.dita"/>
+  <topicref href="topics/meshing.dita"/>
+</map>

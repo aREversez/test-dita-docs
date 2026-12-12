@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE troubleshooting PUBLIC "-//OASIS//DTD DITA Troubleshooting//EN" "troubleshooting.dtd">
+<troubleshooting id="licence-failed" xml:lang="en">
+  <title>Licence check fails</title>
+  <shortdesc>The solver stops at start-up with E2001.</shortdesc>
+  <troublebody>
+    <condition><p>The message <msgnum>E2001</msgnum> is written.</p></condition>
+    <troubleSolution>
+      <cause><p>The licence server is not reachable.</p></cause>
+      <remedy><title>Check the network</title>
+        <responsibleParty>Network administrator</responsibleParty>
+        <steps><step><cmd>Ping the licence server.</cmd></step>
+          <step><cmd>Open port 27000.</cmd></step></steps></remedy>
+    </troubleSolution>
+    <troubleSolution>
+      <cause><p>The licence file expired.</p></cause>
+      <remedy><steps-informal><p>Request a new licence. See <xref keyref="topic-licence"/>.</p></steps-informal></remedy>
+    </troubleSolution>
+  </troublebody>
+</troubleshooting>

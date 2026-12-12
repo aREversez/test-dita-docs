@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="backup" xml:lang="en">
+  <title>Backing up a project</title>
+  <shortdesc>Create a restorable copy of a project.</shortdesc>
+  <taskbody>
+    <steps-unordered>
+      <step><cmd>Close the project.</cmd></step>
+      <step><cmd>Copy the project folder.</cmd></step>
+    </steps-unordered>
+    <postreq><p>Store the copy outside the working folder.</p></postreq>
+  </taskbody>
+</task>

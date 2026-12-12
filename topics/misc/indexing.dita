@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="indexing" xml:lang="en">
+  <title>Indexing</title>
+  <shortdesc>Index entries of all kinds.</shortdesc>
+  <prolog><metadata><keywords><indexterm>index<indexterm>nested</indexterm></indexterm></keywords></metadata></prolog>
+  <body>
+    <p>Text with <indexterm>solver<indexterm>threads</indexterm></indexterm> an inline entry.</p>
+    <p><indexterm><index-sort-as>aaa</index-sort-as>Sorted</indexterm> <indexterm>cars<index-see>vehicles</index-see></indexterm>
+      <indexterm>trucks<index-see-also>vehicles</index-see-also></indexterm>
+      <indexterm start="ix-range">Range entry</indexterm>Some text spanning a range.<indexterm end="ix-range"/></p>
+    <p><indexterm keyref="product-solver"/>Keyed index term.</p>
+  </body>
+</topic>

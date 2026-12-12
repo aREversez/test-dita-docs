@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="meshing" xml:lang="zh-CN">
+  <title>网格划分</title>
+  <shortdesc>网格把零件划分为足够小的单元，以捕捉应力梯度。</shortdesc>
+  <conbody>
+    <section id="size"><title>单元尺寸</title><p>单元越小，结果越精确，运行时间也越长。</p>
+      <image href="../../images/mesh-example.png"><alt>孔附近的加密网格</alt></image></section>
+    <section id="quality"><title>网格质量</title><p>长宽比应保持在 10 以下。</p></section>
+  </conbody>
+</concept>

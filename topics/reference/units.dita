@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="units" xml:lang="en">
+  <title>Units</title>
+  <shortdesc>Supported unit systems.</shortdesc>
+  <refbody>
+    <simpletable><sthead><stentry>Quantity</stentry><stentry>SI</stentry><stentry>US</stentry></sthead>
+      <strow><stentry>Length</stentry><stentry>m</stentry><stentry>in</stentry></strow>
+      <strow><stentry>Force</stentry><stentry>N</stentry><stentry>lbf</stentry></strow></simpletable>
+    <section id="unit-note"><title>Note</title><p conref="../reuse/library.dita#library/support-contact"/></section>
+  </refbody>
+</reference>

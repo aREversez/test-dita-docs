@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dita PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
+<dita>
+  <topic id="bundle-a"><title>Bundle topic A</title><body><p>First topic in a ditabase file.</p></body></topic>
+  <concept id="bundle-b"><title>Bundle concept B</title><conbody><p>Second, a concept, see <xref href="#bundle-a"/>.</p></conbody></concept>
+  <task id="bundle-c"><title>Bundle task C</title><taskbody><steps><step><cmd>Do it.</cmd></step></steps></taskbody></task>
+  <reference id="bundle-d"><title>Bundle reference D</title><refbody><section><p>Fourth.</p></section></refbody></reference>
+  <glossentry id="bundle-e"><glossterm>bundle</glossterm><glossdef>Several topics in one file.</glossdef></glossentry>
+  <troubleshooting id="bundle-f"><title>Bundle troubleshooting F</title><troublebody><condition><p>X</p></condition><troubleSolution><cause><p>Y</p></cause><remedy><steps-informal><p>Z</p></steps-informal></remedy></troubleSolution></troublebody></troubleshooting>
+</dita>
