@@ -54,3 +54,7 @@ npm test
 printed as `-` (expected, not reported) and `+` (reported, not expected). When a change is intended, run
 `npm run test:update`, read the git diff, and update [EXPECTED-FINDINGS.md](EXPECTED-FINDINGS.md). To test a local
 build of dita-tools, set `DITA_CHECK` to its `packages/dita-check/dist/cli.js`.
+
+The expected files record a case-sensitive file system (Linux, as in CI). On Windows and macOS the wrong-case
+reference finds its file, so the test leaves out the missing-topic and orphan findings that only Linux reports, and
+`test:update` refuses to run there.

@@ -61,6 +61,19 @@ function missingFrom(list, other) {
   });
 }
 
+// Windows and macOS ignore case in file names by default, so there the planted wrong-case reference finds its
+// file: dita-check reports the capitalization, but not a missing topic and not an orphan. Linux reports all three.
+const ignoresCase = existsSync(join(root, 'defects', 'topics', 'case-mismatch-target.dita'));
+const caseSensitiveOnly = (f) =>
+  (f.file === 'defects/defects.ditamap' && f.category === 'missing-reference'
+    && f.message.endsWith('topics/case-mismatch-target.dita')) ||
+  (f.file === 'defects/topics/Case-Mismatch-Target.dita' && f.category === 'unreferenced-file');
+
+if (update && ignoresCase) {
+  console.error('The expected files record a case-sensitive file system: run test:update on Linux (or WSL).');
+  process.exit(2);
+}
+
 const cli = findCli();
 let failed = 0;
 mkdirSync(expectedDir, { recursive: true });
@@ -79,6 +92,9 @@ for (const [name, args] of Object.entries(cases)) {
     continue;
   }
   const expected = JSON.parse(readFileSync(file, 'utf8'));
+  if (ignoresCase && expected.findings) {
+    expected.findings = expected.findings.filter((f) => !caseSensitiveOnly(f));
+  }
   if (JSON.stringify(actual) === JSON.stringify(expected)) {
     console.log(`ok     ${name}`);
     continue;
