@@ -23,19 +23,20 @@ function findCli() {
 
 const maps = (...names) => [...names.map((name) => `${name}.ditamap`), '--root', '.'];
 
+// What each case shows when it matches, and how dita-check is run for it.
 const cases = {
-  suite: maps('maps/suite'),
-  'suite-book': maps('maps/suite-book'),
-  'zh-CN': maps('zh-CN/suite'),
-  course: maps('learning/course'),
-  'course-book': maps('learning/course-book'),
-  'subject-scheme': maps('scheme/subject-scheme'),
-  taxonomy: maps('classify/taxonomy'),
+  suite: ['the product manual passes', maps('maps/suite')],
+  'suite-book': ['its bookmap edition passes', maps('maps/suite-book')],
+  'zh-CN': ['the Chinese mirror passes', maps('zh-CN/suite')],
+  course: ['the training course passes', maps('learning/course')],
+  'course-book': ['the course as a book passes', maps('learning/course-book')],
+  'subject-scheme': ['the subject scheme passes', maps('scheme/subject-scheme')],
+  taxonomy: ['the classification map passes', maps('classify/taxonomy')],
   // With the suite, so that the clean topics the defect topics link to still get their keys.
-  defects: maps('maps/suite', 'defects/defects'),
-  orphans: ['--config', 'tests/orphans.json'],
+  defects: ['the planted defects are reported', maps('maps/suite', 'defects/defects')],
+  orphans: ['files no map reaches are listed', ['--config', 'tests/orphans.json']],
   // A topic given as a map: the tool must refuse it with exit code 2.
-  'wrong-input': ['defects/topics/wrong-input.dita', '--root', '.'],
+  'wrong-input': ['a topic given as a map is refused', ['defects/topics/wrong-input.dita', '--root', '.']],
 };
 
 function run(cli, args) {
@@ -46,6 +47,14 @@ function run(cli, args) {
   if (result.status !== 0 && result.status !== 1) return { exit: result.status, error: result.stderr.trim() };
   const { findings, refused } = JSON.parse(result.stdout);
   return { exit: result.status, findings, refused };
+}
+
+/** What a run found, in a few words: an "ok" line alone reads as "no problems". */
+function found(result) {
+  if (result.exit === 2) return 'refused (exit 2)';
+  const count = (severity) => (result.findings ?? []).filter((f) => f.severity === severity).length;
+  const words = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+  return `${words(count('error'), 'error')}, ${words(count('warning'), 'warning')}`;
 }
 
 const line = (f) => `${f.file}:${f.line}: ${f.severity}: ${f.message} [${f.category}]`;
@@ -64,8 +73,9 @@ function missingFrom(list, other) {
 const cli = findCli();
 let failed = 0;
 mkdirSync(expectedDir, { recursive: true });
+if (!update) console.log('"ok" means the result matches the saved one, not that there are no findings.\n');
 
-for (const [name, args] of Object.entries(cases)) {
+for (const [name, [shows, args]] of Object.entries(cases)) {
   const actual = run(cli, args);
   const file = join(expectedDir, `${name}.json`);
   if (update) {
@@ -80,11 +90,12 @@ for (const [name, args] of Object.entries(cases)) {
   }
   const expected = JSON.parse(readFileSync(file, 'utf8'));
   if (JSON.stringify(actual) === JSON.stringify(expected)) {
-    console.log(`ok     ${name}`);
+    console.log(`ok     ${name.padEnd(16)}${shows.padEnd(35)}${found(actual)}`);
     continue;
   }
   failed++;
-  console.log(`FAIL   ${name}`);
+  const counts = found(actual) === found(expected) ? found(actual) : `${found(actual)}, expected ${found(expected)}`;
+  console.log(`FAIL   ${name.padEnd(16)}${shows.padEnd(35)}${counts}`);
   if (actual.exit !== expected.exit) console.log(`  exit code ${actual.exit}, expected ${expected.exit}`);
   if (actual.error !== expected.error) console.log(`  stderr: ${actual.error}`);
   const now = (actual.findings ?? []).map(line);
@@ -94,7 +105,10 @@ for (const [name, args] of Object.entries(cases)) {
   if (JSON.stringify(actual.refused) !== JSON.stringify(expected.refused)) console.log('  refused files differ');
 }
 
+const total = Object.keys(cases).length;
 if (failed > 0) {
-  console.log(`\n${failed} of ${Object.keys(cases).length} cases differ`);
+  console.log(`\n${failed} of ${total} cases differ`);
   process.exitCode = 1;
+} else if (!update) {
+  console.log(`\n${total} of ${total} match. What each planted defect should trigger: EXPECTED-FINDINGS.md`);
 }
