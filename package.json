@@ -1,0 +1,13 @@
+{
+  "name": "test-dita-docs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A synthetic DITA 1.3 corpus for testing dita-check.",
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "test:update": "node tests/run.mjs --update"
+  },
+  "devDependencies": {
+    "dita-check": "0.2.0"
+  }
+}

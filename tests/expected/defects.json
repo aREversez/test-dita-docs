@@ -1,0 +1,244 @@
+{
+  "exit": 1,
+  "findings": [
+    {
+      "file": "defects/circular-b.ditamap",
+      "line": 3,
+      "severity": "error",
+      "category": "recursive-reference",
+      "message": "Map reference closes a cycle; this map is already being processed: circular-a.ditamap"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 5,
+      "severity": "warning",
+      "category": "duplicate-key",
+      "message": "Duplicate key definition \"dup-key\" (2 definitions in this key scope)"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 6,
+      "severity": "warning",
+      "category": "duplicate-key",
+      "message": "Duplicate key definition \"dup-key\" (2 definitions in this key scope)"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 8,
+      "severity": "error",
+      "category": "missing-reference",
+      "message": "Referenced topic not found: topics/not-there.dita"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 12,
+      "severity": "error",
+      "category": "dita-parse",
+      "message": "Problem parsing \"topics/malformed.dita\" as DITA content: Unexpected close tag"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 15,
+      "severity": "error",
+      "category": "missing-reference",
+      "message": "Referenced topic not found: topics/missing-topic.dita"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 16,
+      "severity": "error",
+      "category": "incorrect-case-reference",
+      "message": "File name capitalization does not match the file on disk (\"Case-Mismatch-Target.dita\"): topics/case-mismatch-target.dita"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 16,
+      "severity": "error",
+      "category": "missing-reference",
+      "message": "Referenced topic not found: topics/case-mismatch-target.dita"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 17,
+      "severity": "error",
+      "category": "undefined-key",
+      "message": "Key reference \"undefined-topicref-key\" does not match any key definition"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 18,
+      "severity": "error",
+      "category": "missing-reference",
+      "message": "Referenced map not found: missing.ditamap"
+    },
+    {
+      "file": "defects/defects.ditamap",
+      "line": 19,
+      "severity": "error",
+      "category": "recursive-reference",
+      "message": "Map reference closes a cycle; this map is already being processed: defects.ditamap"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 6,
+      "severity": "error",
+      "category": "missing-reference",
+      "message": "Referenced topic not found: no-such-file.dita"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 6,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: no-such-file.dita"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 7,
+      "severity": "error",
+      "category": "invalid-id-reference",
+      "message": "Referenced ID path \"overview/no-such-id\" not found"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 8,
+      "severity": "error",
+      "category": "invalid-ref-topic-id",
+      "message": "Referenced topic id \"no-such-topic\" not found"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 9,
+      "severity": "error",
+      "category": "undefined-key",
+      "message": "Key reference \"undefined-key\" does not match any key definition"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 10,
+      "severity": "error",
+      "category": "undefined-key",
+      "message": "Key reference \"undefined-ph-key\" does not match any key definition"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 11,
+      "severity": "error",
+      "category": "missing-resource",
+      "message": "Referenced resource not found: ../../images/missing.png"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 12,
+      "severity": "error",
+      "category": "invalid-id-reference",
+      "message": "Referenced ID path \"broken-links/nowhere\" not found"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 13,
+      "severity": "error",
+      "category": "invalid-id-reference",
+      "message": "Referenced ID path \"library/no-such-element\" not found"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 14,
+      "severity": "error",
+      "category": "missing-reference",
+      "message": "Referenced conref target not found: missing-library.dita#x/y"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 15,
+      "severity": "error",
+      "category": "undefined-key",
+      "message": "Key reference \"undefined-lib/something\" does not match any key definition"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 17,
+      "severity": "error",
+      "category": "missing-reference",
+      "message": "Referenced topic not found: missing-link-target.dita"
+    },
+    {
+      "file": "defects/topics/broken-links.dita",
+      "line": 17,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: missing-link-target.dita"
+    },
+    {
+      "file": "defects/topics/duplicate-ids.dita",
+      "line": 7,
+      "severity": "error",
+      "category": "duplicate-element-id",
+      "message": "Duplicate element id \"dup\" in the same topic"
+    },
+    {
+      "file": "defects/topics/keys-user.dita",
+      "line": 4,
+      "severity": "error",
+      "category": "undefined-key",
+      "message": "Key reference \"unused-elsewhere\" does not match any key definition"
+    },
+    {
+      "file": "defects/topics/malformed.dita",
+      "line": 3,
+      "severity": "error",
+      "category": "validation",
+      "message": "XML error: Unexpected close tag"
+    },
+    {
+      "file": "defects/topics/no-doctype.dita",
+      "line": 2,
+      "severity": "error",
+      "category": "class-format",
+      "message": "Class attribute not specified on <body>; no DTD gives it a class"
+    },
+    {
+      "file": "defects/topics/no-doctype.dita",
+      "line": 2,
+      "severity": "error",
+      "category": "class-format",
+      "message": "Class attribute not specified on <p>; no DTD gives it a class"
+    },
+    {
+      "file": "defects/topics/no-doctype.dita",
+      "line": 2,
+      "severity": "error",
+      "category": "class-format",
+      "message": "Class attribute not specified on <title>; no DTD gives it a class"
+    },
+    {
+      "file": "defects/topics/no-doctype.dita",
+      "line": 2,
+      "severity": "error",
+      "category": "class-format",
+      "message": "Class attribute not specified on <topic>; no DTD gives it a class"
+    },
+    {
+      "file": "defects/topics/same-topic-id.dita",
+      "line": 3,
+      "severity": "error",
+      "category": "duplicate-id",
+      "message": "Duplicate topic id \"overview\" (2 topics share it)"
+    },
+    {
+      "file": "maps/suite.ditamap",
+      "line": 62,
+      "severity": "warning",
+      "category": "missing-navtitle",
+      "message": "External reference has no navigation title: modules/mesher.ditamap"
+    },
+    {
+      "file": "topics/intro/overview.dita",
+      "line": 3,
+      "severity": "error",
+      "category": "duplicate-id",
+      "message": "Duplicate topic id \"overview\" (2 topics share it)"
+    }
+  ],
+  "refused": []
+}

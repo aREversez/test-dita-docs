@@ -34,8 +34,23 @@ Every file outside `defects/` is validated against the official OASIS DITA 1.3 D
 npx dita-check maps/suite.ditamap --root .
 npx dita-check maps/suite-book.ditamap --root .
 npx dita-check zh-CN/suite.ditamap --root .
-npx dita-check defects/defects.ditamap --root .
+npx dita-check maps/suite.ditamap defects/defects.ditamap --root .
 ```
 
 Run sub-maps (`maps/modules`, `learning`, `classify`) only through a root map that supplies the shared keys;
 on their own they report undefined keys by design.
+
+Run `defects.ditamap` together with `suite.ditamap`: on its own, the clean topics that the defect topics link to
+have no keys, and their undefined-key errors hide the planted ones.
+
+## Testing dita-check
+
+```sh
+npm install
+npm test
+```
+
+`tests/run.mjs` runs each case and compares the findings and the exit code with `tests/expected/`. A difference is
+printed as `-` (expected, not reported) and `+` (reported, not expected). When a change is intended, run
+`npm run test:update`, read the git diff, and update [EXPECTED-FINDINGS.md](EXPECTED-FINDINGS.md). To test a local
+build of dita-tools, set `DITA_CHECK` to its `packages/dita-check/dist/cli.js`.

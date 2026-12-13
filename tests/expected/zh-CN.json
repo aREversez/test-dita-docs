@@ -1,0 +1,20 @@
+{
+  "exit": 0,
+  "findings": [
+    {
+      "file": "topics/tasks/licence.dita",
+      "line": 8,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: ../troubleshooting/licence-failed.dita"
+    },
+    {
+      "file": "topics/troubleshooting/licence-failed.dita",
+      "line": 17,
+      "severity": "warning",
+      "category": "resource-only-target",
+      "message": "Topic \"../../topics/tasks/licence.dita\" is published only as resource-only; the cross-reference will break"
+    }
+  ],
+  "refused": []
+}

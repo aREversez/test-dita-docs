@@ -1,0 +1,13 @@
+{
+  "exit": 0,
+  "findings": [
+    {
+      "file": "maps/suite.ditamap",
+      "line": 62,
+      "severity": "warning",
+      "category": "missing-navtitle",
+      "message": "External reference has no navigation title: modules/mesher.ditamap"
+    }
+  ],
+  "refused": []
+}

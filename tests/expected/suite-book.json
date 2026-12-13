@@ -1,0 +1,27 @@
+{
+  "exit": 0,
+  "findings": [
+    {
+      "file": "topics/intro/architecture.dita",
+      "line": 7,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: ../reference/file-formats.dita"
+    },
+    {
+      "file": "topics/reference/cli-options.dita",
+      "line": 32,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: config-file.dita"
+    },
+    {
+      "file": "topics/reference/error-codes.dita",
+      "line": 7,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: ../concepts/boundary-conditions.dita"
+    }
+  ],
+  "refused": []
+}

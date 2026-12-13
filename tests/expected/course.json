@@ -1,0 +1,34 @@
+{
+  "exit": 0,
+  "findings": [
+    {
+      "file": "topics/concepts/meshing.dita",
+      "line": 25,
+      "severity": "warning",
+      "category": "resource-only-target",
+      "message": "Topic \"../tasks/run-solver.dita\" is published only as resource-only; the cross-reference will break"
+    },
+    {
+      "file": "topics/learning/content.dita",
+      "line": 8,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: ../concepts/meshing.dita"
+    },
+    {
+      "file": "topics/tasks/licence.dita",
+      "line": 8,
+      "severity": "warning",
+      "category": "unreferenced-link",
+      "message": "Link target is not referenced in any map: ../troubleshooting/licence-failed.dita"
+    },
+    {
+      "file": "topics/troubleshooting/licence-failed.dita",
+      "line": 17,
+      "severity": "warning",
+      "category": "resource-only-target",
+      "message": "Topic \"../../topics/tasks/licence.dita\" is published only as resource-only; the cross-reference will break"
+    }
+  ],
+  "refused": []
+}

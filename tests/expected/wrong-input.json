@@ -1,0 +1,4 @@
+{
+  "exit": 2,
+  "error": "defects/topics/wrong-input.dita: not a DITA map (its root element is <topic>)"
+}

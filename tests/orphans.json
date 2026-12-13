@@ -1,0 +1,14 @@
+{
+  "root": "..",
+  "orphans": true,
+  "maps": [
+    "../maps/suite.ditamap",
+    "../maps/suite-book.ditamap",
+    "../zh-CN/suite.ditamap",
+    "../learning/course.ditamap",
+    "../learning/course-book.ditamap",
+    "../scheme/subject-scheme.ditamap",
+    "../classify/taxonomy.ditamap",
+    "../defects/defects.ditamap"
+  ]
+}

@@ -1,0 +1,27 @@
+name: dita-check
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+
+jobs:
+  expected-findings:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-package-lock
+      - run: npm test
+
+  # The published GitHub Action on the clean suite: it must pass, and its warning must show as an annotation.
+  action:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aREversez/dita-tools/packages/dita-check@dita-check-0.2.0
+        with:
+          version: 0.2.0
+          maps: maps/suite.ditamap
