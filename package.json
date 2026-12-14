@@ -8,6 +8,6 @@
     "test:update": "node tests/run.mjs --update"
   },
   "devDependencies": {
-    "dita-check": "0.3.0"
+    "dita-check": "0.4.0"
   }
 }
